@@ -1,0 +1,1 @@
+Pytorch Implementation of Convolutional Neural Networks to detect spoof attacks on face recognition systems.
